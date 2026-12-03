@@ -1,6 +1,6 @@
 # molesk
 
-> Written largely by AI, reviewed and maintained by me
+> Designed, reviewed and maintained by me. Most of the code was written by AI.
 
 Simple yet customizable, self-hosted platform that renders a directory of Markdown files as a website. One file is one page, folders become the sidebar. Suits docs, a blog, a book or private notes.
 
